@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>張睿淼 · ZHANG RUIMIAO | 3D Orbital CV & Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- CV01 3px Top Acid-Lime Journey Progress Rail -->
+    <div class="top-progress" aria-hidden="true">
+      <div class="top-progress__fill" id="top-progress-fill"></div>
+    </div>
+
+    <!-- WebGL 3D Space & 8K Realistic Earth Canvas -->
+    <div id="webgl-container" aria-label="Interactive 3D Earth Visualization"></div>
+
+    <!-- Subtle Editorial Scrim Overlay (active over 3D Earth views) -->
+    <div class="cinema-vignette" aria-hidden="true"></div>
+
+    <!-- 3D-Projected Floating City Callout Labels -->
+    <div id="markers-layer"></div>
+
+    <!-- Main Interactive Bilingual CV01 Editorial HUD & Views -->
+    <div id="ui-root"></div>
+
+    <!-- Full-Screen Dark Editorial Portfolio Project Viewer (.pv) -->
+    <div id="pv-overlay" class="pv" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+    <!-- Experience Milestone Spotlight Modal -->
+    <div id="detail-modal" class="detail-modal-overlay" role="dialog" aria-modal="true" aria-hidden="true"></div>
+
+    <!-- Acid-Lime Editorial Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- CV01 Editorial Curtain Preloader (0 → 100 tabular-nums) -->
+    <div id="preloader" class="loader">
+      <div class="loader__top">
+        <span>ZHANG RUIMIAO — PORTFOLIO 2026</span>
+        <span>8K ORBITAL ENGINE</span>
+      </div>
+      <div class="loader__num" id="loader-num">00</div>
+      <div class="loader__bar">
+        <div class="loader__bar-fill" id="loader-bar-fill"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

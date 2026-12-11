@@ -1,0 +1,13 @@
+# Dependencies & local build output
+node_modules/
+dist/
+
+# Local version archives, agent index & private source resume PDF (never push publicly)
+archive/
+.codegraph/
+*.pdf
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
